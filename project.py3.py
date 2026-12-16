@@ -1,6 +1,4 @@
 import pandas as pd
-
-# Step 1 - Create a sample dataset
 data = {
     'Study_Hours': [2, 4, 5, 1, 6, 3, 7, 4],
     'Attendance': [65, 80, 90, 55, 95, 75, 98, 82],
@@ -10,17 +8,11 @@ data = {
 
 df = pd.DataFrame(data)
 print(df)
-
-
-# Step 2 - Inspect the dataset
 print(df.head())
 print(df.info())
 print(df.describe())
 print(df.isnull().sum())
 print(df.duplicated().sum())
-
-
-# Step 3 - Add missing data and handle it
 df.loc[2, 'Attendance'] = None
 print(df.isnull().sum())
 
